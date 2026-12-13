@@ -74,6 +74,14 @@ The output CSV includes the following columns:
 | **Preamble**                   | The bill’s full description starting with “A”.     |
 | **Word Link**                  | Link to the Word document version of the bill.     |
 
+### Current export
+
+`2026_127_House_Prefile_1.csv` contains the 677 House bills and resolutions
+from the December 10, 2026 prefile batch for the 2027 session. Titles, sponsors,
+and first referrals come from the [SC POL prefile guide](https://scpol.info/prefiles/);
+preambles and Word links come from the
+[official House prefile page](https://www.scstatehouse.gov/sess127_2027-2028/hpref27/pref27h1.htm).
+
 ### How It Works
 
 1. The script parses the provided `prefile_url` to extract metadata (e.g., session, year, chamber, prefile number).
